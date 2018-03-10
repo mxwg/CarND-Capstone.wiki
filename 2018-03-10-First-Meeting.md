@@ -1,12 +1,12 @@
 # Agenda first Final Project Meeting
 ## 1. Introduction round
-2. Intro to github / project organization
+## 2. Intro to github / project organization
   - add collaborators --> done
   - branches vs. forks --> branches
   - wiki for documentation --> ok
   - issues / milestones
 
-3. Workpackages for the project
+## 3. Workpackages for the project
 Aim is to build MVPs (minimal viable products) along the way.
 Proposal:
 - get car to move (fake `waypoint_updater`, `twist_controller`)
@@ -15,7 +15,9 @@ Proposal:
 - get car to stop when needed (fake red light detection)
 - get car to stop in front of red lights
 
-Node descriptions based on [classroom|https://classroom.udacity.com/nanodegrees/nd013/parts/6047fe34-d93c-4f50-8336-b70ef10cb4b2/modules/e1a23b06-329a-4684-a717-ad476f0d8dff/lessons/462c933d-9f24-42d3-8bdc-a08a5fc866e4/concepts/455f33f0-2c2d-489d-9ab2-201698fbf21a].
+--> We created milestones for these goals.
+
+## Node descriptions based on [classroom](https://classroom.udacity.com/nanodegrees/nd013/parts/6047fe34-d93c-4f50-8336-b70ef10cb4b2/modules/e1a23b06-329a-4684-a717-ad476f0d8dff/lessons/462c933d-9f24-42d3-8bdc-a08a5fc866e4/concepts/455f33f0-2c2d-489d-9ab2-201698fbf21a).
 
 - `tl_detector`
   - detect and classify red lights in topic `/image_color`
@@ -32,13 +34,13 @@ Node descriptions based on [classroom|https://classroom.udacity.com/nanodegrees/
 
 
 # Bagfiles related to the project
-- [Traffic light detection test video (only video topics)|https://drive.google.com/file/d/0B2_h37bMVw3iYkdJTlRSUlJIamM/view]
-- [camera_transform_corrected.bag|https://drive.google.com/file/d/0B2_h37bMVw3iMDNteHVvR1NHQ0E/view]
-- [udacity_successful_light_detection.bag|https://drive.google.com/file/d/0B2_h37bMVw3iT0ZEdlF4N01QbHc/view]
+- [Traffic light detection test video (only video topics)](https://drive.google.com/file/d/0B2_h37bMVw3iYkdJTlRSUlJIamM/view)
+- [camera_transform_corrected.bag](https://drive.google.com/file/d/0B2_h37bMVw3iMDNteHVvR1NHQ0E/view)
+- [udacity_successful_light_detection.bag](https://drive.google.com/file/d/0B2_h37bMVw3iT0ZEdlF4N01QbHc/view)
 
 # ROS info
-catkin workspace root is: `~/carnd/ros` (repo cloned to folder named carnd in your home)
-Visualization can be done in `rviz`: `rosrun rviz rviz`
+- catkin workspace root is: `~/carnd/ros` (repo cloned to folder named carnd in your home)
+- Visualization can be done in `rviz`: `rosrun rviz rviz`; rviz configurations will be committed.
 
 # Next steps
 - everyone looks at the code and creates issues assigned to the milestones
