@@ -36,7 +36,15 @@ Node descriptions based on [classroom|https://classroom.udacity.com/nanodegrees/
 - [camera_transform_corrected.bag|https://drive.google.com/file/d/0B2_h37bMVw3iMDNteHVvR1NHQ0E/view]
 - [udacity_successful_light_detection.bag|https://drive.google.com/file/d/0B2_h37bMVw3iT0ZEdlF4N01QbHc/view]
 
-
 # ROS info
 catkin workspace root is: `~/carnd/ros` (repo cloned to folder named carnd in your home)
 Visualization can be done in `rviz`: `rosrun rviz rviz`
+
+# Next steps
+- everyone looks at the code and creates issues assigned to the milestones
+- notify people on slack about stuff you do
+- assign an issue to you if you're working
+- commit often, also push after you're done
+
+# Open points
+- Is there a requirement for a separate obstacle detector? Are traffic lights the only obstacles?
