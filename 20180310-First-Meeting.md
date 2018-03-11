@@ -41,6 +41,25 @@ Proposal:
 # ROS info
 - catkin workspace root is: `~/carnd/ros` (repo cloned to folder named carnd in your home)
 - Visualization can be done in `rviz`: `rosrun rviz rviz`; rviz configurations will be committed.
+- some helpful lines for your `~/.bashrc`:
+```
+MY_CATKIN_WS=~/carnd/ros
+# Source ROS if available
+if [ -f /opt/ros/kinetic/setup.bash ]; then
+  source /opt/ros/kinetic/setup.bash
+
+  if [ -f ${MY_CATKIN_WS}/devel/setup.bash ]; then
+    source ${MY_CATKIN_WS}/devel/setup.bash
+  fi  
+else
+  echo "[Warning] ROS not installed..."
+fi
+alias ccd='cd ${MY_CATKIN_WS}/src'
+alias cm='pushd .; cd ${MY_CATKIN_WS} && catkin_make; popd'
+alias cm-clean='mv ${MY_CATKIN_WS}/build ${MY_CATKIN_WS}/devel /tmp'
+alias simclean='rm -rf ~/.config/unity3d/Udacity/self_driving_car_nanodegree_program/Player.log'
+alias sim='simclean && ~/data/linux_sys_int/sys_int.x86_64'
+```
 
 # Next steps
 - everyone looks at the code and creates issues assigned to the milestones
