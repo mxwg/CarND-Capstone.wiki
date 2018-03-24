@@ -6,6 +6,7 @@ Launch everything:
 - `roslaunch styx_site.launch` #(main launchfile)
 - `sim` #(if you use the custom .bashrc entries)
 - `roslaunch visualization.launch` #(optional visualization in rviz)
+- terminal program: "terminator", install with `sudo apt install terminator`
 
 # 2. Team status updates
 - getting ROS to work
