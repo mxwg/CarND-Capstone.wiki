@@ -8,4 +8,5 @@
 # Next steps
 - incorporate ideas from newly published walkthrough ([branch](https://github.com/mxwg/CarND-Capstone/tree/feature/slow-down-for-traffic-lights))
 - slow down for red lights (same branch)
+- train network for traffic light recognition
 - integrate traffic light detector with the rest
